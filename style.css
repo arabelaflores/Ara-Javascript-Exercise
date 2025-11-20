@@ -1,0 +1,65 @@
+:root{
+    --bg:#002E2D;
+    --card:#011E1C;
+    --accent:#0b63d6;
+    --muted:#6b7280;
+    --danger:#d9534f;
+    --radius:12px;
+    --max-width:980px;
+    font-family: Inter, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;
+  }
+  
+  *{box-sizing:border-box}
+  html,body{height:100%;margin:0;background:var(--bg);color:#fff}
+  .container{max-width:var(--max-width);margin:28px auto;padding:20px}
+  
+  .hero{display:flex;flex-direction:column;align-items:center;text-align:center;gap:12px;margin-bottom:18px}
+  .hero-logo{max-width:470px;width:100%;height:auto;border-radius:8px}
+  .lead{color:var(--muted);max-width:760px}
+  
+  .form-card{background:var(--card);border-radius:var(--radius);padding:22px;box-shadow:0 6px 20px rgba(11,99,214,0.06)}
+  .row{display:flex;gap:12px;flex-wrap:wrap}
+  .field{flex:1 1 220px;display:flex;flex-direction:column;margin-bottom:12px}
+  .field.full{flex-basis:100%}
+  label{font-weight:600;margin-bottom:8px}
+  input[type="text"],input[type="email"],input[type="tel"],input[type="number"],select{
+    padding:10px 12px;border-radius:8px;border:1px solid #e6e9ef;background:#fff;outline:none;font-size:14px
+    
+  }
+  input:focus,select:focus{box-shadow:0 0 0 4px rgba(11,99,214,0.06);border-color:var(--accent)}
+  .error{color:var(--danger);font-size:13px;height:18px;margin-top:6px}
+  
+  hr{border:none;border-top:1px solid #eef2f6;margin:18px 0}
+  
+  .payment-guide h2{margin:0 0 6px 0}
+  .payment-guide p{color:var(--muted);margin:0 0 12px 0}
+  
+  .qr-section{display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+  .qr{width:120px;height:120px;object-fit:contain;border-radius:8px;border:1px solid #eef2f6;padding:8px;background:#fff}
+  .bank-info{color:#333;font-size:14px}
+  
+  .drop-zone{
+    border:2px dashed #e6e9ef;border-radius:10px;padding:18px;text-align:center;background:linear-gradient(180deg, rgba(255,255,255,0.6), transparent);
+    position:relative;cursor:pointer
+  }
+  .drop-zone p{margin:6px 0}
+  .drop-zone input[type="file"]{position:absolute;inset:0;opacity:0;cursor:pointer}
+  
+  .preview{margin-top:12px;display:flex;gap:12px;flex-wrap:wrap}
+  .preview img{width:120px;height:120px;object-fit:cover;border-radius:8px;border:1px solid #e6e9ef}
+  
+  .actions{display:flex;gap:12px;margin-top:16px}
+  .btn{padding:10px 16px;border-radius:8px;border:1px solid #e6e9ef;background:#fff;cursor:pointer}
+  .btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}
+  .btn:active{transform:translateY(1px)}
+  
+  .form-message{margin-top:12px;color:var(--accent);font-weight:600}
+  
+  .powered{display:flex;justify-content:center;margin-top:18px}
+  .powered img{max-width:200px;opacity:0.9}
+  
+  /* Responsive */
+  @media (max-width:720px){
+    .row{flex-direction:column}
+    .qr-section{flex-direction:column;align-items:flex-start}
+  }

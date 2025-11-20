@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>BNI Taguig at 9 — Registration</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+<div class="container">
+    <div class="left">
+      <h1>Welcome!</h1>
+      <p class="lead">
+        9 years. 1 unforgettable night.</p>
+      <p class="lead">
+        Let's celebrate what you built this year.</p>
+      <p class="lead">
+        The referrals you gave. The connections you made. The businesses you helped grow.</p>
+        <p class="lead">
+            On February 20, we're gathering to recognize our best members and toast to another year of showing up for each other.</p>
+          <p class="lead">
+            Good food. Great company. The recognition you've earned.</p>
+          <p class="lead">
+            Fill out the form below. Let's do this.</p>
+      <header class="hero">
+        <img src="bni9logo.png" alt="BNI Taguig at 9 Logo" class="hero-logo" />
+</div>
+</div>
+
+<div class="right">
+    <section class="form-card">
+      <form id="registrationForm" novalidate>
+        <div class="row">
+          <div class="field">
+            <label for="firstName">First Name *</label>
+            <input id="firstName" name="firstName" type="text" required />
+            <span class="error" data-for="firstName"></span>
+          </div>
+
+          <div class="field">
+            <label for="lastName">Last Name *</label>
+            <input id="lastName" name="lastName" type="text" required />
+            <span class="error" data-for="lastName"></span>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field">
+            <label for="contactNumber">Contact Number *</label>
+            <input id="contactNumber" name="contactNumber" type="tel" placeholder="+63xxxxxxxxxx" required />
+            <span class="error" data-for="contactNumber"></span>
+          </div>
+
+          <div class="field">
+            <label for="chapter">Chapter *</label>
+            <select id="chapter" name="chapter" required>
+              <option value="" select disabled>Select chapter</option>
+              <option>All Star</option>
+              <option>Catalyst</option>
+              <option>Dauntless</option>
+              <option>Dynamic</option>
+              <option>Empire</option>
+              <option>Elite</option>
+              <option>Gear</option>
+              <option>Grit</option>
+              <option>Iconic</option>
+              <option>Rise</option>
+              <option>Trailblazer</option>
+            </select>
+            <span class="error" data-for="chapter"></span>
+          </div>
+        </div>
+
+        <div class="row">
+          <div class="field full">
+            <label for="email">Email *</label>
+            <input id="email" name="email" type="email" required />
+            <span class="error" data-for="email"></span>
+          </div>
+        </div>
+
+        <hr />
+
+        <section class="payment-guide">
+          <h2>Payment guide</h2>
+          <p>
+            Please note that the payment amount is based on the current month.
+            <strong>November ₱2,500; December ₱3,000; Feb 1–19 ₱3,800; Feb 20 ₱5,000</strong>.
+          </p>
+
+          <div class="row">
+            <div class="field">
+              <label for="paymentPeriod">Payment Period</label>
+              <select id="paymentPeriod" name="paymentPeriod">
+                <option value="2500">November — ₱2,500</option>
+                <option value="3000">December — ₱3,000</option>
+                <option value="3800">Feb 1–19 — ₱3,800</option>
+                <option value="5000">Feb 20 — ₱5,000</option>
+              </select>
+            </div>
+
+            <div class="field">
+              <label for="amount">Amount (PHP)</label>
+              <input id="amount" name="amount" type="number" readonly value="2500" />
+            </div>
+          </div>
+
+          <div class="qr-section">
+            <img src="qrcode.png" alt="Union Bank QR Code" class="qr" />
+            <div class="bank-info">
+              <p><strong>Bank:</strong> UnionBank of the Philippines</p>
+              <p><strong>Account Name:</strong> Maria Corazon J. Dorado or Reniegin L. Pinga</p>
+              <p><strong>Account Number:</strong> 1024 0002 0795</p>
+            </div>
+          </div>
+        </section>
+
+        <hr />
+
+        <section class="file-upload">
+          <label>Proof of Payment *</label>
+          <div id="dropZone" class="drop-zone">
+            <p>Drag and drop files here</p>
+            <p class="muted">Max file size: 2MB · File format: .jpg .jpeg .png</p>
+            <input id="fileInput" type="file" accept=".jpg,.jpeg,.png" required />
+          </div>
+          <div id="preview" class="preview"></div>
+          <span class="error" data-for="fileInput"></span>
+        </section>
+
+        <div class="actions">
+          <button type="submit" class="btn primary">Register</button>
+          <button type="reset" class="btn">Reset</button>
+        </div>
+
+        <p id="formMessage" class="form-message" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <footer class="powered">
+      <img src="QE360Logo.png" alt="powered by QE 360" />
+    </footer>
+  </main>
+</div>
+
+  <script src="test.js"></script>
+</body>
+</html>
